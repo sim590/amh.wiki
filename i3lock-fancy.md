@@ -19,7 +19,7 @@ once:
 
 ```lua
 awful.key({ modkey,	"Control", "Shift"   }, "Delete", function ()
-    amh.spawn("bash -c \'pgrep -u $USER -x i3lock || " .. "i3lock-fancy" .. "\'", nil, false)
+    amh.spawn("pgrep -u $USER -x i3lock || i3lock-fancy", nil, false)
     awful.spawn.easy_async("i3lock-fancy", function (stdout, stderr, exitreason, exitcode)
         amh.spawn("pkill -u $USER -x i3lock", nil, false)
     end)
