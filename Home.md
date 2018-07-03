@@ -32,16 +32,16 @@ remote hosts you wish to use.
 
 ### Current API
 
-| Member                  | Description                                           |
-|-------------------------|-------------------------------------------------|
-| `amh.hosts`             | (*Type*: array of strings) the list of hosts to use in the form `avahi-name.local`. |
-| `amh.spawn`             | (*Type*: function) spawns a process on all remote hosts. |
-| `amh.synergy`           | (*Type*: function) spawns a menu to select hosts on which to spawn `synergy`. |
-| `amh.synergy_icon`      | (*Type*: string) the icon to display on the menu for synergy. |
-| `amh.mpv`               | (*Type*: function) spawns a menu to select the host on which to spawn `mpv` with the content of the clipboard as argument. |
-| `amh.mpv_icon`          | (*Type*: string) the icon to display on the menu for mpv. |
-| `amh.i3lock_fancy`      | (*Type*: function) spawns a menu to select the hosts on which to spawn `i3lock-fancy`. |
-| `amh.i3lock_fancy_icon` | (*Type*: string) the icon to display on the menu for i3lock-fancy. |
+| Member                  | Description                                                                                                                |
+|-------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| `amh.hosts`             | (type: *array of strings*) the list of hosts to use in the form `avahi-name.local`.                                        |
+| `amh.spawn`             | (type: *function*) spawns a process on all remote hosts.                                                                   |
+| `amh.synergy`           | (type: *function*) spawns a menu to select hosts on which to spawn `synergy`.                                              |
+| `amh.synergy_icon`      | (type: *string*) the icon to display on the menu for synergy.                                                              |
+| `amh.mpv`               | (type: *function*) spawns a menu to select the host on which to spawn `mpv` with the content of the clipboard as argument. |
+| `amh.mpv_icon`          | (type: *string*) the icon to display on the menu for mpv.                                                                  |
+| `amh.i3lock_fancy`      | (type: *function*) spawns a menu to select the hosts on which to spawn `i3lock-fancy`.                                     |
+| `amh.i3lock_fancy_icon` | (type: *string*) the icon to display on the menu for i3lock-fancy.                                                         |
 
 #### `amh.hosts`
 
@@ -56,8 +56,8 @@ spawn(cmd, cb, verbose)
 
 Arguments:
 
-- `cmd` (*type*: string): the command to spawn on the remote host.
-- `cb` (*type*: function): the function to call after the command has terminated on each remote.
+- `cmd` (type: *string*): the command to spawn on the remote host.
+- `cb` (type: *function*): the function to call after the command has terminated on each remote.
 - `verbose`: `true` for verbose message upon success/failure, `false` otherwise.
 
 #### `amh.synergy`
@@ -74,7 +74,7 @@ amh.mpv(url)
 
 Arguments:
 
-- `url`: (*type*: string) the URL to open with `mpv`.
+- `url`: (type: *string*) the URL to open with `mpv`.
 
 #### `amh.i3lock_fancy`
 
