@@ -38,6 +38,8 @@ remote hosts you wish to use.
 | `amh.spawn`             | (type: *function*) spawns a process on all remote hosts.                                                                   |
 | `amh.synergy`           | (type: *function*) spawns a menu to select hosts on which to spawn `synergy`.                                              |
 | `amh.synergy_icon`      | (type: *string*) the icon to display on the menu for synergy.                                                              |
+| `amh.barrier`           | (type: *function*) spawns a menu to select hosts on which to spawn `barrier`.                                              |
+| `amh.barrier_icon`      | (type: *string*) the icon to display on the menu for synergy.                                                              |
 | `amh.mpv`               | (type: *function*) spawns a menu to select the host on which to spawn `mpv` with the content of the clipboard as argument. |
 | `amh.mpv_icon`          | (type: *string*) the icon to display on the menu for mpv.                                                                  |
 | `amh.i3lock_fancy`      | (type: *function*) spawns a menu to select the hosts on which to spawn `i3lock-fancy`.                                     |
@@ -64,6 +66,12 @@ Arguments:
 
 ```lua
 amh.synergy()
+```
+
+#### `amh.barrier`
+
+```lua
+amh.barrier()
 ```
 
 #### `amh.mpv`
